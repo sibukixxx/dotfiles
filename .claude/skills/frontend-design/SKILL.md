@@ -12,6 +12,8 @@ references:
 
 Create production-quality frontend interfaces that are visually distinctive, well-structured, and maintainable.
 
+文言、レイアウト、動作、装飾は `rules/core/ui.md` に従う。このスキルと食い違うときは、リポジトリ固有のルール、`rules/core/ui.md`、このスキルの順に優先する。技術スタックは既存のものに合わせる。
+
 ## Core Principles
 
 ### Design Quality
